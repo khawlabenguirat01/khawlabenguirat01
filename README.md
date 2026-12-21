@@ -11,9 +11,6 @@
   <img src="./case-file.svg" width="100%" alt="Khawla: Université Sorbonne Paris Nord, looking for a 2-month internship">
 </p>
 
-### Featured project
-**Gesture photo gallery**: a web photo gallery you control with hand gestures through your webcam.
-
 ### Tools
 ![HTML](https://img.shields.io/badge/HTML-8C0C28?style=flat-square)
 ![CSS](https://img.shields.io/badge/CSS-8C0C28?style=flat-square)
